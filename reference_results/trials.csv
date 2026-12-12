@@ -1,0 +1,16 @@
+method,seed,evaluations,makespan_ms
+GPC-reconstructed,11,3000,706
+GPC-reconstructed,29,3000,660
+GPC-reconstructed,47,3000,656
+GPC-reconstructed,71,3000,671
+GPC-reconstructed,101,3000,653
+GA,11,3000,583
+GA,29,3000,542
+GA,47,3000,555
+GA,71,3000,567
+GA,101,3000,562
+TLBO,11,3000,573
+TLBO,29,3000,618
+TLBO,47,3000,567
+TLBO,71,3000,592
+TLBO,101,3000,596

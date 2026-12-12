@@ -1,0 +1,4 @@
+method,trials,median_ms,min_ms,max_ms
+GPC-reconstructed,5,660.0,653,706
+GA,5,562.0,542,583
+TLBO,5,592.0,567,618
